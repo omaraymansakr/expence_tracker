@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Coffee",
+    "amount": 45.0
+  },
+  {
+    "title": "Lunch",
+    "amount": 120.0
+  },
+  {
+    "title": "Bus Ticket",
+    "amount": 15.0
+  },
+  {
+    "title": "Notebook",
+    "amount": 35.5
+  },
+  {
+    "title": "Mobile Recharge",
+    "amount": 70.0
+  }
+]
